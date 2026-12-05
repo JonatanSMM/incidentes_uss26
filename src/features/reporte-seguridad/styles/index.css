@@ -1,0 +1,6 @@
+/* Estilos compartidos de la feature. Todo cuelga de .reporte-seguridad para no filtrarse al resto de la app.
+   Los estilos propios de cada componente viven junto a él (<Componente>.css, con scoped). */
+@import './tokens.css';
+@import './base.css';
+@import './ui.css';
+@import './formularios.css';

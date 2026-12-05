@@ -1,0 +1,10 @@
+/* Estilos globales mínimos de la app. Lo específico de cada pantalla vive en su feature. */
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body { margin: 0; }

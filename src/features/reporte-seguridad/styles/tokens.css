@@ -1,0 +1,15 @@
+/* Design tokens de la feature. Cambiar aquí para re-tematizar. */
+.reporte-seguridad {
+  --azul: #1762a5;
+  --azul2: #2169a8;
+  --azul-hover: #174f83;
+  --borde: #dfe7ef;
+  --borde-control: #cfd9e4;
+  --fondo: #fff;
+  --txt: #253f5e;
+  --mut: #536b84;
+  --error: #d33;
+  --superficie: #fff;
+  --superficie-panel: #fff;
+  --superficie-encabezado: #edf3f8;
+}

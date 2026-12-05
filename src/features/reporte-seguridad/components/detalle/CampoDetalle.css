@@ -1,0 +1,12 @@
+.campo-detalle { margin: 0; }
+.campo-detalle > label { display: block; }
+.control-texto { position: relative; }
+.campo-detalle textarea { resize: vertical; min-height: 76px; }
+.con-dictado textarea { padding-right: 44px; }
+.boton-dictado { position: absolute; top: 8px; right: 8px; display: grid; width: 32px; height: 32px; place-items: center; padding: 6px; border: 1px solid #b9cde4; border-radius: 6px; background: #fff; color: var(--azul2); cursor: pointer; }
+.boton-dictado:hover:not(:disabled) { background: #edf4fc; }
+.boton-dictado:focus-visible { outline: 2px solid var(--azul2); outline-offset: 2px; }
+.boton-dictado:disabled { color: var(--mut); cursor: not-allowed; }
+.boton-dictado svg { width: 20px; height: 20px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.estado-dictado { display: block; margin-top: 4px; }
+.contador { display: block; color: var(--mut); font-size: 11px; font-weight: 400; text-align: right; }

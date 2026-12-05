@@ -1,0 +1,16 @@
+.dialog-cab { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.dialog-cab h2 { flex: 1; }
+.cerrar { flex: none; }
+.opciones-dialog { width: min(640px, calc(100% - 32px)); max-width: 640px; max-height: calc(100% - 32px); overflow: auto; padding: 16px; color: var(--txt); background: var(--superficie-panel); border: 1px solid var(--borde); border-radius: 12px; }
+.opciones-dialog::backdrop { background: rgb(8 30 55 / 55%); }
+.categoria-activa { display: flex; align-items: center; gap: 12px; padding: 12px; background: var(--superficie-encabezado); border-radius: 8px 8px 0 0; }
+.categoria-activa small { display: block; margin-top: 3px; color: var(--mut); }
+.categoria-activa > div { flex: 1; }
+.opciones { list-style: none; margin: 0; padding: 0 12px; background: #fff; border: 1px solid var(--borde); border-radius: 0 0 8px 8px; }
+.opciones li { border-bottom: 1px solid var(--borde); }
+.opciones li:last-child { border: 0; }
+.check { display: flex; align-items: center; gap: 10px; margin: 0; padding: 12px 0; font-weight: 500; cursor: pointer; }
+.check input { width: 18px; height: 18px; }
+.opcion-etiqueta { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
+.opcion-etiqueta > b { color: #22679a; font: 600 12px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.opcion-etiqueta > span { color: var(--txt); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }

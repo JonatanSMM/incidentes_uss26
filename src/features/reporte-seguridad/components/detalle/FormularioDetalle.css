@@ -1,0 +1,8 @@
+.detalle-panel { display: flex; flex-direction: column; gap: 8px; min-width: 0; overflow: hidden; }
+.encabezado-detalle { margin-bottom: 4px; }
+.encabezado-detalle .encabezado-modulo { margin-bottom: 8px; }
+.encabezado-detalle p { margin: 0; color: var(--mut); font-size: 13px; }
+.estado-envio { margin: 0; font-size: 13px; }
+.estado-envio.procesando { color: var(--azul); }
+.estado-envio.exito { color: #187044; }
+.estado-envio.error { color: var(--error); }

@@ -1,0 +1,46 @@
+/* Campos de formulario: bloques, etiquetas, inputs, radios y pills de gravedad. */
+.reporte-seguridad .bloque { border: 1px solid var(--borde); border-radius: 8px; margin: 0 0 12px; padding: 12px; background: var(--superficie); }
+.reporte-seguridad legend { background: var(--superficie-encabezado); color: #1B3A5C; font-weight: 700; padding: 2px 10px; border-radius: 4px; }
+.reporte-seguridad .fila { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.reporte-seguridad .fila > label { min-width: 0; }
+.reporte-seguridad label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.reporte-seguridad .campo-fecha-notificacion { color: var(--txt); }
+.reporte-seguridad .etiqueta-fecha-notificacion { display: block; margin-bottom: 4px; }
+.reporte-seguridad .control-fecha-notificacion { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 0 10px; border: 1px solid var(--borde-control); border-radius: 6px; background: linear-gradient(135deg, #fff, var(--superficie-encabezado)); }
+.reporte-seguridad .icono-fecha-notificacion { flex: 0 0 19px; width: 19px; height: 19px; stroke: var(--azul2); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.reporte-seguridad .campo-fecha-notificacion input[type=datetime-local] { flex: 1; min-width: 0; margin: 0; padding: 8px 0; border: 0; outline: 0; background: transparent; color: var(--azul); font: inherit; font-variant-numeric: tabular-nums; opacity: 1; -webkit-text-fill-color: var(--azul); }
+.reporte-seguridad .campo-fecha-notificacion input[type=datetime-local]:disabled { cursor: default; }
+.reporte-seguridad label b,
+.reporte-seguridad .grupo b { color: var(--error); }
+.reporte-seguridad input[type=date],
+.reporte-seguridad input[type=number],
+.reporte-seguridad input[type=search],
+.reporte-seguridad input[type=text],
+.reporte-seguridad select,
+.reporte-seguridad textarea { display: block; box-sizing: border-box; max-width: 100%; width: 100%; min-width: 0; margin-top: 4px; padding: 8px 10px; font: inherit; color: var(--txt); background: var(--superficie); border: 1px solid var(--borde-control); border-radius: 6px; }
+.reporte-seguridad .err { border-color: var(--error) !important; }
+.reporte-seguridad .control-fecha-notificacion:has(input.err) { border-color: var(--error); }
+.reporte-seguridad small { display: block; color: var(--error); font-size: 12px; font-weight: 400; }
+.reporte-seguridad .grupo { font-weight: 600; font-size: 13px; margin: 6px 0; }
+
+/* Radios */
+.reporte-seguridad .radios { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.reporte-seguridad .radio { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; margin: 0 0 6px; }
+.reporte-seguridad .radio.grande { display: flex; align-items: flex-start; }
+.reporte-seguridad .radio.grande span { display: block; }
+.reporte-seguridad .radio em { display: block; font-style: normal; font-weight: 400; font-size: 12px; color: var(--mut); }
+
+/* Pills de gravedad */
+.reporte-seguridad .pills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.reporte-seguridad .pill { display: flex; align-items: center; justify-content: center; gap: 4px; margin: 0; padding: 8px 4px; border: 1px solid; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.reporte-seguridad .pill input { accent-color: currentColor; }
+.reporte-seguridad .pill.leve { color: #2e7d32; background: #e8f5e9; border-color: #a5d6a7; }
+.reporte-seguridad .pill.moderado { color: #b26a00; background: #fff6e0; border-color: #ffd27a; }
+.reporte-seguridad .pill.grave { color: #d9531e; background: #ffece4; border-color: #ffb597; }
+.reporte-seguridad .pill.muerte { color: #c62839; background: #ffe5e8; border-color: #f4a3ac; }
+.reporte-seguridad .pill.on { box-shadow: 0 0 0 2px currentColor; }
+
+@media (max-width: 760px) {
+  .reporte-seguridad .fila { grid-template-columns: minmax(0, 1fr); }
+  .reporte-seguridad .pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

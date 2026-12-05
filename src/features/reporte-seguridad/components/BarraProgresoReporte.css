@@ -1,0 +1,67 @@
+.barra-reporte {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 32px;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borde);
+}
+
+.contexto-reporte { min-width: 0; }
+.migas-reporte { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: #557391; }
+.migas-reporte span:last-child { color: var(--txt); }
+.contexto-reporte h2 {
+  margin: 4px 0 0;
+  color: #1B3A5C;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.contexto-reporte p { margin: 2px 0 0; color: var(--mut); font-size: 15px; }
+
+.acciones-reporte {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  padding: 5px;
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  background: var(--superficie-encabezado);
+  box-shadow: 0 4px 12px #1835530a;
+}
+.boton-reporte {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--mut);
+  font: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+.boton-reporte svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.boton-reporte:hover { background: #fff; color: var(--txt); }
+.boton-reporte:active { transform: translateY(1px); }
+.boton-reporte.activo { background: var(--azul2); color: #fff; box-shadow: 0 3px 8px #2169a833; }
+.boton-reporte.activo:hover { background: var(--azul-hover); }
+.boton-reporte:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+
+@media (max-width: 900px) {
+  .barra-reporte { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .acciones-reporte { max-width: 100%; flex-wrap: wrap; }
+}
+
+@media (max-width: 480px) {
+  .barra-reporte { padding: 14px 32px; }
+  .contexto-reporte p { font-size: 13px; }
+  .boton-reporte { gap: 6px; padding: 7px 8px; font-size: 12px; white-space: normal; }
+}
